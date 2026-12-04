@@ -2,68 +2,40 @@
 
 ### 🎉 Added Icons
 
-- `bookmark`
+- `dollarsign`
 
-- `bookmarked`
+- `fare`
 
-- `bookmarkedroutes`
+- `farefull`
 
-- `comparingroutes`
+- `farehalf`
 
-- `europeanunion`
+- `faresection`
 
-- `ferry`
-
-- `ferrydock`
-
-- `libra`
-
-- `librabalance`
-
-- `libraleft`
-
-- `libraleftonly`
-
-- `libraright`
-
-- `librarightonly`
-
-- `lock`
-
-- `privacy`
-
-- `remove`
-
-- `save`
-
-- `saved`
-
-- `savedcomparingroutes`
-
-- `train`
-
-- `trainstation`
-
-- `tram`
-
-- `tramstop`
-
-- `unitedstates`
-
-- `unlock`
+- `hongkongtransport`
 
 ### ✏️ Modified Icons
 
 - `call`
 
+- `comparingroutes`
+
 - `directioncircular`
 
-- `minibus`
+- `down`
 
-- `minibusandbus`
+- `ferry`
+
+- `ferrydock`
+
+- `left`
+
+- `moon`
 
 - `refresh`
 
-- `taxicallstation`
-
 - `taxifleet`
+
+- `trainstation`
+
+- `tramstop`
