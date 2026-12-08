@@ -2,4 +2,4 @@
 
 ### 🎉 Added Icons
 
-- `feedback`
+- `bug`
