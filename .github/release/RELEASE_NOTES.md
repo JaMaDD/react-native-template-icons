@@ -2,4 +2,16 @@
 
 ### 🎉 Added Icons
 
-- `bug`
+- `busstop`
+
+- `faresectionend`
+
+- `faresectionstart`
+
+- `minibusstop`
+
+- `stopsign`
+
+### ❌ Removed Icons
+
+- `faresection`

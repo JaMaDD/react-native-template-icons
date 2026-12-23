@@ -47,7 +47,6 @@
   "saved": 59437,
   "libra": 59438,
   "questionmark": 59439,
-  "faresection": 59440,
   "scroll": 59441,
   "gear": 59442,
   "savedcomparingroutes": 59443,
@@ -80,5 +79,10 @@
   "tramstop": 59470,
   "taxicrossharbourstand": 59471,
   "feedback": 59472,
-  "bug": 59473
+  "bug": 59473,
+  "stopsign": 59474,
+  "busstop": 59475,
+  "minibusstop": 59476,
+  "faresectionend": 59477,
+  "faresectionstart": 59478
 }
